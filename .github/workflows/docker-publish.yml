@@ -24,4 +24,4 @@ jobs:
         with:
           context: .
           push: true
-          tags: Nandinim007/nodejs-app:latest
+          tags: nandinim007/nodejs-app:latest
